@@ -54,6 +54,7 @@ class ds {
 ## 1. Classe cenarioClass
 
 **Representa um cenário no jogo.**
+
 **Atributos:**
 - img: Caminho para a imagem que ilustra o cenário.
 - descricao: Texto descritivo sobre o cenário.
@@ -65,6 +66,7 @@ class ds {
 ## 2. Classe TrilhaClass
 
 **Representa uma trilha sonora associada a uma fase do jogo.**
+
 **Atributos:**
 - img: Caminho para a imagem associada à fase (ou trilha sonora).
 - descricao: Uma breve descrição da fase ou trilha sonora.
@@ -77,6 +79,7 @@ class ds {
 ## 3. Classe dicaClass
 
 **Representa uma dica que pode ser útil no jogo.**
+
 **Atributos:**
 - img: Caminho para a imagem associada à dica.
 - titulo: Título da dica.
@@ -89,7 +92,8 @@ class ds {
 ## 4. Classe personagemClass
 
 **Representa um personagem do jogo.**
-**Atributos:**
+
+*Atributos:**
 - img: Caminho para a imagem do personagem.
 - nome: Nome do personagem.
 - descricao: Breve descrição do personagem, incluindo características ou papel na história.
@@ -101,6 +105,7 @@ class ds {
 ## 5. Classe historiaClass
 
 **Representa uma seção de texto com a história do jogo.**
+
 **Atributos:**
 - descricao: Texto detalhado que narra a história ou enredo do jogo.
 - Uso:
@@ -110,6 +115,7 @@ class ds {
 
 ## 6. Classe ds
 **Representa um desenvolvedor ou colaborador do jogo.**
+
 **Atributos:**
 - nome: Nome do desenvolvedor.
 - img: Caminho para a imagem (foto ou avatar) do desenvolvedor.
